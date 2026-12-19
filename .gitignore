@@ -1,0 +1,10 @@
+node_modules
+dist
+reference
+backups
+.env
+.remember
+docs
+s3.ps1
+kling
+frames
